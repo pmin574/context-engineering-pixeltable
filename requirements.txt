@@ -1,0 +1,10 @@
+pixeltable
+sentence-transformers
+lancedb
+faiss-cpu
+pypdf
+python-dotenv
+tiktoken
+numpy
+pandas
+requests
