@@ -1,0 +1,39 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+*.key
+
+# API Keys
+*.pem
+config.ini
+
+# Vector databases
+vector_db/
+*.lance
+
+# Pixeltable data
+.pixeltable/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
